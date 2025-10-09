@@ -1,0 +1,1 @@
+<h1>Welcome to StoryCircle</h1><p>Homepage loaded successfully.</p>

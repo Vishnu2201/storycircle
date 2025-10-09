@@ -1,0 +1,1 @@
+<h1>Novel Form</h1><p>Form for adding or editing a novel.</p>

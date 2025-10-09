@@ -1,0 +1,1 @@
+<h1>{{ $chapter->title ?? 'Chapter Title' }}</h1><p>Chapter page loaded successfully.</p>

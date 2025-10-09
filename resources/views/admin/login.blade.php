@@ -1,0 +1,1 @@
+<h1>Admin Login</h1><form method='post' action='/admin/login'>@csrf<input type='text' name='email'><input type='password' name='password'><button>Login</button></form>

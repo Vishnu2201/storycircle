@@ -1,0 +1,1 @@
+<h1>{{ $novel->title ?? 'Novel Title' }}</h1><p>Novel page loaded successfully.</p>
